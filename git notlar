@@ -1,0 +1,131 @@
+# GİT NOTLARI
+## git status
+
+´´´bash
+git status
+´´´
+
+
+ne işe yarar?
+çalışma alanındaki değişiklikleri 
+gösterir.
+
+---
+
+## git add
+
+´´´bash
+git add .
+´´´
+
+ne işe yarar?
+dosyaları stage alanına ekler
+
+---
+
+## git commit 
+
+´´´bash
+git commit -m "ilk commit"
+´´´
+
+ne iş yapar?
+stage alanındaki değişiklikleri kalıcı olarak kaydeder.
+
+---
+
+## git log 
+
+´´´bash
+git log
+´´´
+ne işe yarar?
+commit geçmişini gösterir.
+
+---
+
+## git branch
+
+´´´bash
+git branch
+´´´
+ne işe yarar?
+branch'leri listeler.
+
+---
+
+## git switch
+
+´´´bash
+git switch feature
+´´´
+ne işe yarar?
+başka bir branch'e geçer.
+
+---
+
+## git merge
+
+´´´bash
+git merge feature
+´´´
+ne işe yarar?
+iki branch'i birleştirir.
+
+---
+
+## git stash
+´´´bash
+git stash
+´´´
+ne işe yarar?
+commit yapmadan değişiklikleri geçici olarak saklar.
+
+---
+
+## git stash pop
+´´´bash
+git stash pop
+´´´
+ne işe yarar?
+saklanan değişiklikleri geri getirir ve stash listesinden siler.
+
+---
+
+## git stash apply
+´´´bash
+git stash apply
+´´´
+ne işe yarar?
+saklanan değişiklikleri geri getirir
+ama stash listesinden silmez.
+
+---
+
+## git checkout
+´´´bash
+git checkout <commit_id>
+´´´
+ne işe yarar?
+belirli bir commit'e geçer.
+
+---
+
+## git reset
+´´´bash
+git reset <commit_id>
+´´´
+ne işe yarar?
+commit'i geri alır, dosyalar silinmez.
+
+---
+
+## git reset --hard
+´´´bash
+git reset --hard <commit_id>
+´´´
+ne işe yarar?
+commit'i ve yapılan değişiklikleri tamamen siler.
+
+DİKKAT!!!
+geri getirmek zordur 
